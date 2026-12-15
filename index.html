@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="MMSV - FEEDBUCK 2026.12.12">
@@ -89,7 +89,55 @@ footer{color:var(--grey);font-size:12px;text-align:center;padding:24px;line-heig
 .subhead{margin:18px 0 8px;font-size:15px;font-weight:900}
 .subhead::before{content:"";display:inline-block;width:7px;height:.95em;background:var(--acc);margin-right:9px;transform:skewX(-18deg);vertical-align:-2px}
 @media (prefers-reduced-motion:reduce){.card{animation:none}html{scroll-behavior:auto}}
-@media (max-width:560px){header h1{font-size:34px}header{padding:38px 16px 22px}}
+/* スマホ最適化（2026-12-15）: Discordのアプリ内ブラウザで読む前提。
+   横スクロールはタイムラインと表の内側だけに閉じ、ページ全体は
+   横に動かさない。タップ対象は44px前後を確保し、目次ジャンプ先が
+   固定ナビに隠れないよう scroll-margin を付ける */
+@media (max-width:640px){
+html{-webkit-text-size-adjust:100%}
+body{font-size:16px;line-height:1.85;overflow-x:hidden}
+header{padding:34px 16px 20px}
+header h1{font-size:32px}
+header h1 .date{font-size:16px;letter-spacing:.12em}
+header p{font-size:13.5px;line-height:1.7}
+.kicker{letter-spacing:.22em}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.stat{padding:8px 10px}
+.stat b{font-size:16px}
+nav{scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{display:flex;align-items:center;min-height:44px;padding:10px 16px 10px 12px}
+main{padding:4px 12px 48px}
+section{margin-top:36px;scroll-margin-top:58px}
+.card,.player-card{scroll-margin-top:58px}
+.sec-head{gap:10px;margin-bottom:12px}
+.sec-num{font-size:20px;padding:6px 13px 6px 8px}
+h2{font-size:20px}
+.intro{padding:6px 14px}
+.card{padding:16px 14px 10px;margin:14px 0;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+.card h3{font-size:15px;gap:7px}
+.site-label{white-space:normal;font-size:12px}
+.tag{font-size:11.5px}
+p{overflow-wrap:anywhere}
+.next{padding:12px 12px}
+.player-card{padding:14px 14px 6px;margin:16px 0;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+.player-name{font-size:18px;overflow-wrap:anywhere}
+.pview{padding-left:12px;margin:12px 0}
+.pview p,.peval p,.pnote{line-height:1.85}
+.peval{padding:12px 12px 4px}
+.ptable{min-width:460px;font-size:12.5px}
+.ptable th,.ptable td{padding:8px 10px}
+.ptable td:first-child{position:sticky;left:0;background:#0a0a0b;z-index:1}
+.ptable th:first-child{position:sticky;left:0;z-index:2}
+.tl{padding:10px 6px 8px;margin:14px 0 6px}
+.tl-tip{font-size:13px;line-height:1.7;padding:8px 10px}
+.tl-scroll{scrollbar-width:none}
+.tl-scroll::-webkit-scrollbar{display:none}
+.ev2{width:30px;height:30px}
+.ev2.endmark{width:32px;height:32px}
+.hc{height:28px}
+footer{padding:20px 12px}
+}
 
 /*tl-v3*/
 .tl{padding:12px 8px 10px}
