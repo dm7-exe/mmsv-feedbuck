@@ -105,11 +105,11 @@ header p{font-size:13.5px;line-height:1.7}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .stat{padding:8px 10px}
 .stat b{font-size:16px}
-nav{flex-wrap:wrap;overflow-x:visible}
+nav{position:static;flex-wrap:wrap;overflow-x:visible}
 nav::-webkit-scrollbar{display:none}
-nav a{display:flex;align-items:center;justify-content:center;flex:1 1 auto;min-height:44px;padding:8px 10px}
+nav a{display:flex;align-items:center;justify-content:center;flex:1 1 auto;min-height:38px;padding:6px 8px;font-size:12px}
 main{padding:4px 12px 48px}
-section{margin-top:36px;scroll-margin-top:76px}
+section{margin-top:36px;scroll-margin-top:12px}
 .card,.player-card{scroll-margin-top:76px}
 .sec-head{gap:10px;margin-bottom:12px}
 .sec-num{font-size:20px;padding:6px 13px 6px 8px}
@@ -129,10 +129,11 @@ p{overflow-wrap:anywhere}
 .ptable{min-width:0;width:100%;font-size:12px}
 .ptable th,.ptable td{padding:7px 6px;overflow-wrap:anywhere}
 .ptable td:first-child{white-space:normal}
+.ptable th,.ptable td:not(:first-child){white-space:nowrap}
 .tl{padding:10px 6px 8px;margin:14px 0 6px}
 .tl-tip{font-size:13px;line-height:1.7;padding:8px 10px}
 .tl-scroll,.tl-tip{display:none}
-.tl-list{display:block;list-style:none;margin:10px 0 4px;padding:0}
+.tl .tl-list{display:block;list-style:none;margin:10px 0 4px;padding:0}
 .tl-li{display:flex;gap:9px;align-items:flex-start;padding:7px 8px;border-left:3px solid var(--hair);border-bottom:1px solid #1c1c20;font-size:13px;line-height:1.65}
 .tl-li-ally{border-left-color:var(--ally)}
 .tl-li-enemy{border-left-color:var(--enemy)}
