@@ -35,8 +35,11 @@ nav{position:sticky;top:0;z-index:20;display:flex;gap:0;overflow-x:auto;backgrou
 nav a{flex:0 0 auto;color:var(--ink);text-decoration:none;font-size:13px;font-weight:800;padding:11px 18px 11px 14px;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%)}
 nav a:active,nav a:hover{background:var(--acc);color:#fff}
 main{max-width:860px;margin:0 auto;padding:6px 16px 56px}
-section{margin-top:48px;scroll-margin-top:76px}
-.sec-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+section{margin-top:48px;scroll-margin-top:112px}
+/* 章見出しをスクロール中も上部に固定し、今どこの章・マップを
+   読んでいるか分かるようにする（2026-12-15）。PCは固定ナビの
+   直下、スマホはナビが固定でないため画面最上部に止める */
+.sec-head{position:sticky;top:41px;z-index:15;display:flex;align-items:center;gap:14px;margin-bottom:16px;padding:8px 0;background:#050505;border-bottom:1px solid var(--hair)}
 .sec-num{background:var(--acc);color:#fff;font-size:24px;font-weight:900;font-style:italic;line-height:1;padding:7px 16px 7px 10px;font-family:ui-monospace,Menlo,monospace;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}
 h2{font-size:22px;margin:0;font-weight:900;letter-spacing:.02em}
 .sec-head::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,#fff,transparent)}
@@ -109,7 +112,8 @@ nav{position:static;flex-wrap:wrap;overflow-x:visible}
 nav::-webkit-scrollbar{display:none}
 nav a{display:flex;align-items:center;justify-content:center;flex:1 1 auto;min-height:38px;padding:6px 8px;font-size:12px}
 main{padding:4px 12px 48px}
-section{margin-top:36px;scroll-margin-top:12px}
+section{margin-top:36px;scroll-margin-top:64px}
+.sec-head{top:0;padding:7px 0}
 .card,.player-card{scroll-margin-top:76px}
 .sec-head{gap:10px;margin-bottom:12px}
 .sec-num{font-size:20px;padding:6px 13px 6px 8px}
