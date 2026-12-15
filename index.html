@@ -126,10 +126,14 @@ p{overflow-wrap:anywhere}
 .pview{padding-left:12px;margin:12px 0}
 .pview p,.peval p,.pnote{line-height:1.85}
 .peval{padding:12px 12px 4px}
-.ptable{min-width:0;width:100%;font-size:12px}
-.ptable th,.ptable td{padding:7px 6px;overflow-wrap:anywhere}
-.ptable td:first-child{white-space:normal}
-.ptable th,.ptable td:not(:first-child){white-space:nowrap}
+.ptable-wrap{overflow-x:hidden}
+.ptable{min-width:0;width:100%;table-layout:fixed;font-size:12px}
+.ptable th,.ptable td{padding:7px 5px;overflow-wrap:anywhere}
+.ptable th:nth-child(1),.ptable td:nth-child(1){width:25%}
+.ptable th:nth-child(2),.ptable td:nth-child(2){width:23%;white-space:nowrap}
+.ptable th:nth-child(3),.ptable td:nth-child(3){width:11%;white-space:nowrap}
+.ptable th:nth-child(4),.ptable td:nth-child(4){width:14%;white-space:nowrap}
+.ptable th:nth-child(5),.ptable td:nth-child(5){width:27%}
 .tl{padding:10px 6px 8px;margin:14px 0 6px}
 .tl-tip{font-size:13px;line-height:1.7;padding:8px 10px}
 .tl-scroll,.tl-tip{display:none}
